@@ -1,0 +1,52 @@
+{
+  "name": "makedash",
+  "version": "1.0.0",
+  "description": "A lightweight FSCSS library for customizable animated dash effects.",
+  "extension": "fscss",
+  "fscss_version": ">=1.2.7",
+  "engines": {
+    "fscss": ">=1.2.7"
+  },
+  "blocked_methods": [],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CJ-Tech17/makedash.git"
+  },
+  "bugs": {
+    "url": "https://github.com/CJ-Tech17/makedash/issues"
+  },
+  "file": {
+    "usage": {
+      "directive": "dash-",
+      "helpers": [
+        "dash-color(color)",
+        "dash-size(size)",
+        "dash-root(root:root)",
+        "dash-base(elem:.dash, size:48px)",
+        "dash-spinner(class:.dash-spinner, sw:3)",
+        "dash-arc(class:.dash-arc, sw:3)",
+        "dash-ring(class:.dash-ring, sw:2.5)",
+        "dash-line(class:.dash-line, sw:3)",
+        "dash-box(class:.dash-box, sw:2.5)",
+        "dash-draw(class:.dash-draw, sw:3)",
+        "_(class:.dash-spinner, sw:3)",
+        "dash(class:.dash-spinner, sw:3)",
+        "dash-pack()"
+      ]
+    },
+    "modules": ["./makedash.fscss"],
+    "remote": "./makedash.fscss"
+  },
+  "author": {
+    "name": "Joshua Onofe"
+  },
+  "keywords": [
+    "fscss",
+    "css",
+    "animation",
+    "loading",
+    "spinner",
+    "dash"
+  ],
+  "license": "MIT"
+}
