@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>makedash example</title>
+  <script src="https://cdn.jsdelivr.net/npm/fscss@1.2.7/runtime.min.js" defer></script>
+  <style>
+    @import((dash-pack) from "../makedash.fscss")
+    @dash-pack()
+
+    :root {
+      --dash-color: #6ea8ff;
+      --dash-size: 48px;
+      --dash-line-width: 140px;
+      --dash-speed: 1s;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #101722;
+      color: #fff;
+      font: 16px system-ui, sans-serif;
+    }
+
+    main {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+      max-width: 520px;
+      padding: 32px;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="dash dash-spinner" aria-label="Loading"></span>
+    <span class="dash dash-arc" aria-label="Loading"></span>
+    <span class="dash dash-ring" aria-label="Loading"></span>
+    <div class="dash dash-line" aria-hidden="true"></div>
+    <span class="dash dash-box" aria-label="Loading"></span>
+    <span class="dash dash-draw" aria-hidden="true"></span>
+  </main>
+</body>
+</html>
