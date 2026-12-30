@@ -17,7 +17,7 @@
   },
   "file": {
     "usage": {
-      "directive": "dash-",
+      "directive": "",
       "helpers": [
         "dash-color(color)",
         "dash-size(size)",
