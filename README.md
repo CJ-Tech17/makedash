@@ -110,7 +110,7 @@ When the user requests reduced motion, the `dash-root()` definition disables ani
 - FSCSS **1.2.7 or later** (`uri()` support).
 - A browser with CSS masks and CSS custom-property support.
 
-The source has been prepared for FSCSS 1.2.7+. Verify compilation and rendering in your target browser/runtime before using it in production.
+Tested with FSCSS 1.2.7. Compilation and browser rendering were verified successfully.
 
 ## License
 
